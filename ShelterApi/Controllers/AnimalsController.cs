@@ -7,5 +7,6 @@ namespace ShelterApi.Controllers
     [ApiController]
     public class AnimalsController : ControllerBase
     {
+
     }
 }
