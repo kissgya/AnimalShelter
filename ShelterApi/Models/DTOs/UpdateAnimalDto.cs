@@ -1,6 +1,6 @@
 ﻿namespace ShelterApi.Models.DTOs
 {
-    public class NewAnimalDto
+    public class UpdateAnimalDto
     {
         public string Name { get; set; } = null!;
 
